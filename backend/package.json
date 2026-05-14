@@ -1,0 +1,15 @@
+{
+  "name": "gmeet-clone-backend",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "cors": "^2.8.5",
+    "morgan": "^1.10.0"
+  }
+}
